@@ -2,6 +2,8 @@
 
 A web-based AI chat application with streaming responses, conversation history, and admin dashboard.
 
+![AI Chat Screenshot](docs/images/chat-screenshot.png)
+
 ## Features
 
 - **Real-time streaming chat** with stop/regenerate functionality
@@ -34,6 +36,7 @@ A web-based AI chat application with streaming responses, conversation history, 
 
 1. Clone the repository and install dependencies:
    ```bash
+   cd ai-chat
    npm install
    ```
 
@@ -123,23 +126,26 @@ npm run db:studio    # Open Prisma Studio
 ## Project Structure
 
 ```
-src/
-├── app/
-│   ├── (auth)/          # Auth pages (login, register)
-│   ├── (chat)/          # Chat interface
-│   ├── admin/           # Admin dashboard
-│   └── api/             # API routes
-├── components/
-│   ├── ui/              # shadcn/ui components
-│   ├── chat/            # Chat components
-│   ├── layout/          # Layout components
-│   └── providers/       # Context providers
-├── lib/
-│   ├── auth/            # NextAuth configuration
-│   ├── db/              # Prisma client
-│   ├── llm/             # LLM provider abstraction
-│   └── moderation/      # Content moderation
-└── types/               # TypeScript types
+ai-chat/
+├── src/
+│   ├── app/
+│   │   ├── (auth)/          # Auth pages (login, register)
+│   │   ├── (chat)/          # Chat interface
+│   │   ├── admin/           # Admin dashboard
+│   │   └── api/             # API routes
+│   ├── components/
+│   │   ├── ui/              # shadcn/ui components
+│   │   ├── chat/            # Chat components
+│   │   ├── layout/          # Layout components
+│   │   └── providers/       # Context providers
+│   ├── lib/
+│   │   ├── auth/            # NextAuth configuration
+│   │   ├── db/              # Prisma client
+│   │   ├── llm/             # LLM provider abstraction
+│   │   └── moderation/      # Content moderation
+│   └── types/               # TypeScript types
+├── prisma/                  # Database schema and migrations
+└── public/                  # Static assets
 ```
 
 ## License
